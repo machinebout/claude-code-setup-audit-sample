@@ -1,13 +1,14 @@
 {
   "mcpServers": {
     "docs": {
+      "type": "http",
       "url": "https://docs.example.com/mcp"
     },
     "db": {
       "command": "npx",
       "args": ["-y", "@example/postgres-mcp"],
       "env": {
-        "DATABASE_URL": "postgres://admin:s3cretPassw0rd@db.internal.example:5432/invoices"
+        "DATABASE_URL": "${DATABASE_URL}"
       }
     }
   }
