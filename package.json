@@ -1,0 +1,12 @@
+{
+  "name": "invoice-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "lint": "node --check src/server.js && node --check src/due.js"
+  },
+  "engines": { "node": ">=18" }
+}
